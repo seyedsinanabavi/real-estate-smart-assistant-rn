@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Real Estate Smart Assistant",
+    "slug": "real-estate-smart-assistant",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/icon-512.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#202f45"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.realestate.smartassistant"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#202f45"
+      },
+      "package": "com.realestate.smartassistant",
+      "permissions": [
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "plugins": [
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "f6e7221e-a81a-4bef-b42c-4f4fd8fc1e1c"
+      }
+    }
+  }
+}
